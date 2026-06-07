@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bruno Cordeiro Ruschel | Artigos para Festa - Joinville/SC</title>
+    <!-- Bootstrap 5 + Icons + Google Fonts -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Fredoka+One&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --party-pink: #ff6b9d;
+            --party-purple: #c26bff;
+            --party-yellow: #ffd93d;
+            --party-blue: #4ecdc4;
+            --party-orange: #ff9f4a;
+            --dark-bg: #2d2a2e;
+            --soft-bg: #fffaf2;
+        }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--soft-bg);
+            color: #2d2a2e;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3, .display-fun {
+            font-family: 'Fredoka One', cursive;
+        }
+        .navbar {
+            background: linear-gradient(135deg, #ff6b9d 0%, #c26bff 100%);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+            padding: 0.8rem 0;
+        }
+        .navbar-brand {
+            font-family: 'Fredoka One', cursive;
+            font-size: 1.7rem;
+            letter-spacing: 1px;
+        }
+        .navbar-brand, .nav-link {
+            color: white !important;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        .nav-link:hover {
+            color: var(--party-yellow) !important;
+            transform: translateY(-2px);
+        }
+        .hero {
+            background: linear-gradient(135deg, rgba(255,107,157,0.85), rgba(194,107,255,0.8)), url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80');
+            background-size: cover;
+            background-position: center 35%;
+            color: white;
+            padding: 130px 0;
+            text-align: center;
+            margin-top: 70px;
+        }
+        .hero h1 {
+            font-size: 3.8rem;
+            text-shadow: 3px 3px 0 rgba(0,0,0,0.2);
+        }
+        .hero .highlight {
+            color: var(--party-yellow);
+        }
+        .section-title {
+            font-family: 'Fredoka One', cursive;
+            border-bottom: 4px solid var(--party-pink);
+            display: inline-block;
+            padding-bottom: 10px;
+            margin-bottom: 45px;
+            color: #2d2a2e;
+            letter-spacing: 1px;
+        }
+        .card-party {
+            background: white;
+            border-radius: 35px;
+            border: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+            overflow: hidden;
+        }
+        .card-party:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 35px rgba(0,0,0,0.12);
+        }
+        .info-row {
+            background: white;
+            border-radius: 25px;
+            padding: 16px 20px;
+            margin-bottom: 16px;
+            transition: 0.2s;
+            border-left: 5px solid transparent;
+        }
+        .info-row:hover {
+            border-left-color: var(--party-pink);
+            background: #fff9f0;
+            transform: translateX(6px);
+        }
+        .info-icon {
+            font-size: 1.8rem;
+            color: var(--party-purple);
+            margin-right: 18px;
+            min-width: 45px;
+        }
+        .badge-party {
+            background: linear-gradient(135deg, var(--party-pink), var(--party-purple));
+            color: white;
+            font-weight: 700;
+            padding: 6px 18px;
+            border-radius: 40px;
+        }
+        .frase-party {
+            background: linear-gradient(110deg, #ffe6f0, #fff0e6);
+            border-radius: 50px;
+            padding: 22px 30px;
+            font-weight: 600;
+            font-size: 1.2rem;
+            color: #a84362;
+            text-align: center;
+            border-bottom: 4px solid var(--party-yellow);
+        }
+        .artigo-card {
+            background: white;
+            border-radius: 30px;
+            padding: 1.5rem;
+            transition: all 0.25s;
+            height: 100%;
+            border: 2px solid rgba(255,107,157,0.15);
+        }
+        .artigo-card:hover {
+            border-color: var(--party-pink);
+            transform: scale(1.02);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .artigo-icon {
+            font-size: 2.8rem;
+            color: var(--party-orange);
+            margin-bottom: 15px;
+        }
+        .btn-party {
+            background: linear-gradient(135deg, var(--party-pink), var(--party-purple));
+            color: white;
+            font-weight: 700;
+            border-radius: 50px;
+            padding: 12px 35px;
+            transition: 0.3s;
+            border: none;
+        }
+        .btn-party:hover {
+            transform: scale(1.03);
+            box-shadow: 0 8px 20px rgba(255,107,157,0.4);
+            color: white;
+        }
+        .btn-outline-party {
+            border: 2px solid var(--party-pink);
+            color: var(--party-pink);
+            border-radius: 50px;
+            padding: 6px 20px;
+            font-weight: 600;
+        }
+        .btn-outline-party:hover {
+            background: var(--party-pink);
+            color: white;
+        }
+        footer {
+            background: linear-gradient(135deg, #2d2a2e, #1f1d21);
+            color: #e0cbd4;
+            padding: 45px 0 25px;
+            margin-top: 70px;
+        }
+        footer a {
+            color: var(--party-yellow);
+            text-decoration: none;
+        }
+        .categoria-tag {
+            background: #fee3e8;
+            border-radius: 30px;
+            padding: 4px 15px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--party-pink);
+        }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .hero { padding: 90px 0; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">
+            <i class="bi bi-balloon-heart-fill me-2"></i> Bruno Festas & Artigos
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+            <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarMain">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-2">
+                <li class="nav-item"><a class="nav-link" href="#home">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#empresa">A Empresa</a></li>
+                <li class="nav-item"><a class="nav-link" href="#artigos">Artigos para Festa</a></li>
+                <li class="nav-item"><a class="nav-link" href="#decoracoes">Decorações</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="container">
+        <h1><span class="highlight">Bruno Cordeiro Ruschel</span> <br>Transformando sonhos em festas</h1>
+        <p class="lead mt-3">Artigos, decoração e tudo que sua celebração precisa para brilhar. Qualidade e criatividade em cada detalhe!</p>
+        <a href="#artigos" class="btn btn-party mt-3"><i class="bi bi-gift-fill"></i> Ver Coleção de Festa</a>
+    </div>
+</section>
+
+<!-- Frase de impacto -->
+<div class="container mt-5">
+    <div class="frase-party">
+        <i class="bi bi-emoji-sunglasses me-2 fs-3"></i> 
+        “A vida merece ser celebrada — e cada festa é uma história inesquecível que a gente ajuda a construir.” 
+        <i class="bi bi-balloon-fill ms-2 fs-3"></i>
+    </div>
+</div>
+
+<!-- Seção Empresa - Dados completos -->
+<section id="empresa" class="container my-5 pt-4">
+    <div class="text-center mb-4">
+        <h2 class="section-title"><i class="bi bi-building me-2"></i> Nossa Festa MEI</h2>
+        <p class="text-muted">Informações oficiais, contato e localização em Joinville/SC</p>
+    </div>
+    <div class="row g-4">
+        <div class="col-lg-6">
+            <div class="card-party p-4 h-100">
+                <h4><i class="bi bi-trophy-fill text-warning me-2"></i> Dados Legais</h4>
+                <div class="info-row d-flex align-items-start">
+                    <i class="bi bi-card-text info-icon"></i>
+                    <div><strong>Razão Social:</strong> 65.551.032 Bruno Cordeiro Ruschel</div>
+                </div>
+                <div class="info-row d-flex align-items-start">
+                    <i class="bi bi-upc-scan info-icon"></i>
+                    <div><strong>CNPJ:</strong> 65.551.032/0001-20 <span class="text-muted">(65551032000120)</span></div>
+                </div>
+                <div class="info-row d-flex align-items-start">
+                    <i class="bi bi-calendar-heart info-icon"></i>
+                    <div><strong>Abertura:</strong> 08/03/2026 · <span class="badge bg-warning bg-opacity-25 text-dark p-2">há 2 meses e 30 dias</span></div>
+                </div>
+                <div class="info-row d-flex align-items-start">
+                    <i class="bi bi-cash-stack info-icon"></i>
+                    <div><strong>Capital Social:</strong> <span class="fw-bold fs-5">R$ 2.000,00</span> <span class="badge-party ms-2">Matriz</span></div>
+                </div>
+                <div class="info-row d-flex align-items-start">
+                    <i class="bi bi-check-circle-fill info-icon text-success"></i>
+                    <div><strong>Situação:</strong> <span class="text-success fw-bold">ATIVA</span> · Cadastral desde 08/03/2026</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="card-party p-4 h-100">
+                <h4><i class="bi bi-geo-alt-fill text-danger me-2"></i> Onde nos encontrar</h4>
+                <div class="info-row d-flex align-items-start">
+                    <i class="bi bi-house-door info-icon"></i>
+                    <div><strong>Endereço:</strong> Rua Henrique Marquardt, 313 - Bairro Anita Garibaldi<br> CEP: 89203-345 · Joinville, Santa Catarina</div>
+                </div>
+                <div class="info-row d-flex align-items-start">
+                    <i class="bi bi-whatsapp info-icon text-success"></i>
+                    <div><strong>Telefone / WhatsApp:</strong> <a href="tel:+5547996668574" class="text-decoration-none fw-bold">(47) 99666-8574</a> <i class="bi bi-chat-dots-fill text-party"></i></div>
+                </div>
+                <div class="info-row d-flex align-items-start">
+                    <i class="bi bi-envelope-paper info-icon"></i>
+                    <div><strong>E-mail:</strong> <a href="mailto:brunocruschel01@gmail.com">brunocruschel01@gmail.com</a></div>
+                </div>
+                <div class="info-row d-flex align-items-start">
+                    <i class="bi bi-award-fill info-icon text-warning"></i>
+                    <div>
+                        <span class="badge-party"><i class="bi bi-star-fill"></i> MEI - Microempreendedor Individual</span><br>
+                        <span class="mt-2 d-inline-block"><i class="bi bi-check-circle-fill me-1"></i> Optante pelo Simples Nacional desde 08/03/2026</span>
+                        <div class="small mt-2"><strong>Natureza Jurídica:</strong> Empresário (Individual) | Opção MEI: Sim</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row mt-4">
+        <div class="col-12">
+            <div class="bg-white rounded-4 p-3 text-center shadow-sm border-2 border-warning">
+                <i class="bi bi-emoji-laughing fs-2 me-2" style="color: var(--party-pink);"></i> 
+                <span class="fs-5 fw-semibold">Transformando momentos em memórias | Atendimento personalizado para aniversários, casamentos e eventos</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Artigos para Festa (Produtos e Temas) -->
+<section id="artigos" class="container my-5 pt-3">
+    <div class="text-center mb-4">
+        <h2 class="section-title"><i class="bi bi-gift-fill me-2"></i> Artigos para Festa</h2>
+        <p>Enfeites, utensílios, kits completos e muito mais para sua celebração perfeita</p>
+    </div>
+    <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+            <div class="artigo-card">
+                <i class="bi bi-balloon-fill artigo-icon"></i>
+                <h4>Kits de Balões</h4>
+                <p>Balões de látex, metalizados, arco simples e personalizados com números e letras.</p>
+                <span class="categoria-tag">Decoração</span> <span class="categoria-tag ms-1">Aniversário</span>
+                <div class="mt-3"><a href="#" class="btn-outline-party">Ver opções</a></div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="artigo-card">
+                <i class="bi bi-cup-straw artigo-icon"></i>
+                <h4>Louças Descartáveis Temáticas</h4>
+                <p>Pratos, copos, talheres e bandejas com estampas exclusivas: unicórnio, futebol, super-heróis.</p>
+                <span class="categoria-tag">Festa Infantil</span> <span class="categoria-tag ms-1">Chá de Panela</span>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="artigo-card">
+                <i class="bi bi-brightness-alt-high artigo-icon"></i>
+                <h4>Painéis e Backdrops</h4>
+                <p>Painéis 3D, cortinas de glitter, cenários para fotos e kits de aniversário.</p>
+                <span class="categoria-tag">Estrutura</span> <span class="categoria-tag ms-1">Instagramável</span>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="artigo-card">
+                <i class="bi bi-shop artigo-icon"></i>
+                <h4>Lembrancinhas Personalizadas</h4>
+                <p>Saquinhos, tags, potes e mimos com tema personalizado para seus convidados.</p>
+                <span class="categoria-tag">Presenteie</span>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="artigo-card">
+                <i class="bi bi-star-fill artigo-icon"></i>
+                <h4>Kits Festa Completo</h4>
+                <p>Combos econômicos: toalha, pratos, guardanapos, forminhas e enfeites de mesa.</p>
+                <span class="categoria-tag">Promoção</span>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="artigo-card">
+                <i class="bi bi-music-note-beamed artigo-icon"></i>
+                <h4>Acessórios para Festa</h4>
+                <p>Chapéus de aniversário, apitos, confetes, serpentinas e purpurina biodegradável.</p>
+                <span class="categoria-tag">Alegria</span>
+            </div>
+        </div>
+    </div>
+    <div class="text-center mt-5">
+        <a href="#" class="btn btn-party"><i class="bi bi-whatsapp"></i> Solicitar Catálogo de Preços</a>
+    </div>
+</section>
+
+<!-- Decorações e Inspirações -->
+<section id="decoracoes" class="container my-5 pt-2">
+    <div class="text-center mb-4">
+        <h2 class="section-title"><i class="bi bi-brush-fill me-2"></i> Decorações & Tendências</h2>
+        <p>Transforme qualquer espaço com estilo, cor e criatividade</p>
+    </div>
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="artigo-card" style="background: #fff6fb;">
+                <i class="bi bi-flower2 fs-1" style="color: var(--party-pink);"></i>
+                <h5>Arranjos Florais Artificiais</h5>
+                <p class="small">Flores realistas que duram para sempre, ideais para centros de mesa e painéis.</p>
+                <span class="categoria-tag">Romântico</span>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="artigo-card" style="background: #fff6fb;">
+                <i class="bi bi-lamp-fill fs-1" style="color: var(--party-yellow);"></i>
+                <h5>Iluminação Cênica</h5>
+                <p class="small">Luzes de led, cortinas de luz, pisca-pisca e letreiros decorativos.</p>
+                <span class="categoria-tag">Aconchegante</span>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="artigo-card" style="background: #fff6fb;">
+                <i class="bi bi-box-seam fs-1" style="color: var(--party-blue);"></i>
+                <h5>Caixinhas Sensoriais</h5>
+                <p class="small">Kits de texturas e elementos para decoração de mesa de doces e bolo.</p>
+                <span class="categoria-tag">Detalhe Especial</span>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="artigo-card" style="background: #fff6fb;">
+                <i class="bi bi-flag-fill fs-1" style="color: var(--party-orange);"></i>
+                <h5>Bandeirolas Personalizadas</h5>
+                <p class="small">Bandeirolas de tecido, papel colorido, frases e nomes exclusivos.</p>
+                <span class="categoria-tag">Rústico</span>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="artigo-card" style="background: #fff6fb;">
+                <i class="bi bi-cone-striped fs-1" style="color: var(--party-purple);"></i>
+                <h5>Kits de Rua (Festa Junina)</h5>
+                <p class="small">Bandeirinhas, chapéus de palha, balões e itens para festa caipira.</p>
+                <span class="categoria-tag">Arraiá</span>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="artigo-card" style="background: #fff6fb;">
+                <i class="bi bi-egg-fried fs-1"></i>
+                <h5>Decoração Mesa de Bolo</h5>
+                <p class="small">Toppers, porta doces, suportes de cupcake e bolo cenográfico.</p>
+                <span class="categoria-tag">Temático</span>
+            </div>
+        </div>
+    </div>
+    <div class="mt-5 text-center">
+        <div class="frase-party" style="background: #ffe1e9;">
+            <i class="bi bi-stars me-2"></i> “Decoração é a alma da festa — cada detalhe conta uma história de alegria.”
+        </div>
+    </div>
+</section>
+
+<!-- Contato e Localização -->
+<section id="contato" class="container my-5">
+    <div class="row align-items-center">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+            <div class="card-party p-4 h-100">
+                <h3><i class="bi bi-envelope-paper-heart-fill text-pink"></i> Faça seu orçamento</h3>
+                <p>Entre em contato para saber disponibilidade, valores e montagem de kits especiais.</p>
+                <ul class="list-unstyled">
+                    <li class="mb-3"><i class="bi bi-whatsapp fs-5 text-success me-3"></i> <strong>(47) 99666-8574</strong> <span class="badge-party ms-2">WhatsApp</span></li>
+                    <li class="mb-3"><i class="bi bi-envelope-fill fs-5 me-3"></i> brunocruschel01@gmail.com</li>
+                    <li class="mb-3"><i class="bi bi-clock-history fs-5 me-3"></i> Segunda a Sexta: 9h - 19h | Sábado: 9h - 14h</li>
+                    <li><i class="bi bi-geo-alt-fill fs-5 me-3 text-danger"></i> Rua Henrique Marquardt, 313 - Anita Garibaldi, Joinville/SC</li>
+                </ul>
+                <a href="https://wa.me/5547996668574" target="_blank" class="btn btn-party mt-2"><i class="bi bi-chat-dots-fill"></i> Iniciar conversa</a>
+            </div>
+        </div>
+        <div class="col-lg-6 text-center">
+            <i class="bi bi-geo-fill" style="font-size: 5rem; color: var(--party-pink);"></i>
+            <h5 class="mt-2 fw-bold">Joinville - Santa Catarina</h5>
+            <p class="small">Atendemos toda a região Norte de SC e entregamos para todo Brasil via correio. Retire na loja ou peça seu kit festa completo.</p>
+            <a href="https://maps.google.com/?q=Rua+Henrique+Marquardt+313+Joinville+SC" target="_blank" class="btn btn-outline-party">Ver localização no mapa</a>
+            <div class="mt-4">
+                <div class="bg-warning bg-opacity-25 rounded-pill p-2 d-inline-block px-4">
+                    <i class="bi bi-truck"></i> Entregamos para todo o Brasil
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Rodapé -->
+<footer>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-5 mb-4">
+                <h5><i class="bi bi-balloon-heart-fill me-1"></i> Bruno Cordeiro Ruschel</h5>
+                <p>Microempreendedor Individual - Artigos para Festa e Decoração. Alegria e qualidade em cada produto, transformando celebrações em memórias inesquecíveis.</p>
+                <p><i class="bi bi-cnpj"></i> CNPJ: 65.551.032/0001-20 | MEI | Simples Nacional</p>
+            </div>
+            <div class="col-md-4 mb-4">
+                <h5><i class="bi bi-link-45deg"></i> Navegue</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#home" class="text-light-emphasis">→ Início</a></li>
+                    <li><a href="#empresa" class="text-light-emphasis">→ A empresa</a></li>
+                    <li><a href="#artigos" class="text-light-emphasis">→ Artigos para festa</a></li>
+                    <li><a href="#decoracoes" class="text-light-emphasis">→ Decorações</a></li>
+                </ul>
+            </div>
+            <div class="col-md-3 mb-4">
+                <h5><i class="bi bi-chat-heart"></i> Contato direto</h5>
+                <p><i class="bi bi-whatsapp"></i> (47) 99666-8574<br>
+                <i class="bi bi-envelope"></i> brunocruschel01@gmail.com<br>
+                <i class="bi bi-instagram"></i> @brunofestas_joinville</p>
+                <div class="mt-2">
+                    <i class="bi bi-instagram fs-5 me-3"></i>
+                    <i class="bi bi-facebook fs-5 me-3"></i>
+                    <i class="bi bi-tiktok fs-5"></i>
+                </div>
+            </div>
+        </div>
+        <hr class="bg-secondary">
+        <div class="text-center small">
+            © 2026 Bruno Cordeiro Ruschel - MEI Artigos para Festa | Situação Ativa | Todos os direitos reservados.<br>
+            Joinville, Santa Catarina | Fazendo cada celebração brilhar.
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
